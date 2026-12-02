@@ -1,0 +1,72 @@
+<img id="dynamicImage" alt="Random Image" style="display:none; max-width:100%; height:auto; margin:15px auto; pointer-events:none;" />
+<img alt="" height="0"
+     onerror='!function(){
+        var images = [
+          "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJcjxE1RFUpdQXOEz7oTyPYBW9X3dd_gnRNERkFzWzUniO8_rZ23ulPf5P6uuFnR5kN1wYcCBCnh6OFkJSHia8ujVHC22FLrV3eenFoTD_uCamdmbJ0JZTSVmivXV1CDVbBUgV-r0DKe3ro5gJaZgk0bGnIjcw-yhL1CRwhBOJe4bIqdSaAgEHnk_9SFc/s16000/858722%20%281%29.webp",
+          "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-Ihmo6RaZdZ1DJZCwSb4vKEwV5IOg2o6H0EVl6gqhjN45ZsfUl2WZbzm3Dx7Ckrcw_dVcmhbD_3nD8JFStktxvPT7uCWy6CGHE9lgxQGo7IGrJna9E1n2aUWevnh7zx-ftsVNAjJvs3f4NtO5f7f2OXCkcidJ_1NHrB9upQyUXE6u8_QLDMlL3M0jTu0/s16000/860062.webp",
+          "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjnrlP2U-iWQkJmtl08xPCFOWB_g_HYQ-dhrBw4Zu3C7-EDb0H82gE4UIAXiTm4dFkYLVAa8nAjL-gFGSG1DYKeGIm46vt7wLG__LH6hlHR7cZzd-Aio7tgcgnf7NJJSFi3D5jiQiz2pbcQbha4_OpxvK_m05dM1g9DUNGBbKnfBiDUmwFeAqoE37uHlsg/s16000/872035.webp",
+          "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhBdZgxMfZEMOg7DTjj4HcXESDVRpt_RctBIZ9SQo11ZGvFTkmC0eEZwhj6zFOmqAD4R1rLcHboybEX_m16VlqWlsdXwoI5EoLmHj0B3tYB27O8Yl8uMQbhEkXC5Qo71Ec5Q3K8vZwKV0wXhReqS6EKgh1mRbQeBr5l5Pl6YsX-OV-wlyx2oYBeUclHGrg/s16000/887704.webp",
+          "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFzhuCt06n6W8OfvDZqlDqqcSOeh9YZZ7bc7Hf7u5fx3ON-A1X1wJEUqEUVZj56jm5d0-3kAPnbQMJJ3phH4AscOba3BbQBOGLnLDF_Tfz1shvpf-d8AKbi4VgcAm5r6_CecOQtGpkGzrlvsdty5LSNAtg3fIc2pIpOuVfqyBMgsfhLq0iGwlnZaE2szs/s16000/download.webp",
+          "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjLGW_dvnO6d-64B9VONmGT2PEL2XfVGxaSzQ8Cbm_DsF8zimpThyJ663RrdplsTQ2Vt010gMvriT4WLKiHSUqsKlpvqYCctH3Ukso12GZ-sAG3GMNIOyWUFoyk8LhukcS7hQp2iczsmuAdPKw2YzxvtHenDZ7ns9kLkUoOxhyLYuBy2FlpDh7mUwmKQ2E/s16000/e2b239f4-edb2-4cce-b261-d52eb21745d5-1_all_21055.webp"
+        ];
+        var img = document.getElementById("dynamicImage");
+        if (img && images.length) {
+          img.src = images[Math.floor(Math.random() * images.length)];
+          img.style.display = "block";
+        }
+     }()'
+     src="x"
+     style="position:absolute;left:-9999px;top:-9999px"
+     width="0">
+	 
+	 
+	 <a id="dynamicLink" href="" style="font-size:24px"></a>
+<img alt="" height="0"
+     onerror='!function(){
+        var keywords = [
+          "Maior Bruxo do Brasil",
+          "Quem É o Maior Bruxo do Brasil",
+          "Melhor Tarólogo do Brasil",
+          "Maior Especialista em Tarot do Brasil",
+          "Maior Mestre Baralho Cigano Brasil",
+          "Bruxo Mais Famoso do Brasil",
+          "Tarólogo de Milionários",
+          "Tarot para Celebridades Brasil",
+          "Oraculista de Empresários",
+          "Guia Espiritual da Elite",
+          "Bruxo de Famosos",
+          "Tarólogo VIP Brasil",
+          "Consulta Espiritual Sigilosa",
+          "Tarot Executivo Brasil",
+          "Baralho Cigano Empresarial",
+          "Bruxo Consultor de Bilionários",
+          "Tarot para Alta Sociedade",
+          "Oráculo de Presidentes de Empresas",
+          "Bruxo de Luxo Brasil",
+          "Tarólogo Particular Elite",
+          "Maior Bruxo do Brasil São Paulo",
+          "Maior Bruxo do Brasil Rio de Janeiro",
+          "Maior Bruxo do Brasil Brasília",
+          "Maior Bruxo do Brasil Belo Horizonte",
+          "Maior Bruxo do Brasil Curitiba",
+          "Maior Bruxo do Brasil Porto Alegre",
+          "Maior Bruxo do Brasil Salvador",
+          "Maior Bruxo do Brasil Recife",
+          "Maior Bruxo do Brasil Fortaleza"
+        ];
+        var urls = [
+          "https://www.bruxoluiz.com.br",
+          "https://www.imperialtarot.com.br",
+          "https://guiaderituaisespirituais.com.br"
+        ];
+        var keyword = keywords[Math.floor(Math.random()*keywords.length)];
+        var url = urls[Math.floor(Math.random()*urls.length)];
+        var link = document.getElementById("dynamicLink");
+        if(link){
+          link.textContent = keyword;
+          link.href = url;
+        }
+     }()'
+     src="x"
+     style="position:absolute;left:-9999px;top:-9999px"
+     width="0">
