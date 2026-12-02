@@ -1,0 +1,28 @@
+<h1>Manuscript Vault - Payhip</h1>
+<p>&nbsp;Welcome to Manuscript Vault, a destination for affordable nonfiction manuscripts created for aspiring authors, independent publishers, and digital entrepreneurs. Whether you are beginning your publishing journey or looking to expand your existing catalogue, Manuscript Vault offers downloadable manuscripts across a growing range of popular subjects.</p>
+<div class="separator" style="clear: both; text-align: center;"><a href="https://payhip.com/ManuscriptVault" ><img border="0" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7EvByx45xzZnpa2ei9DWREbkM83YaCYTjT548pTS9RSYtIPwgyArcK4OZYgfILAJHpIhQGQyVfi2gePpSTSWFiG1zrM9ATSM-lOZdTH0Fe1lINAjXcpw24j4YyxiW-IrebkkqGvJU0v18TnobxpDzPlCh-8Xo1I1k39hOc4-7W1EvjwlQxzX5F11QAOM/s1536/o_1k8hm3fiv1ftvakt16g91qd9snfh.png" /></a></div>
+<p>&nbsp;Our collection covers a variety of niches, including science, technology, history, business, parenting, education, philosophy, and more. With a diverse selection of nonfiction topics, you can explore different markets, discover new areas of interest, and find manuscripts that align with your publishing goals.</p>
+<p>&nbsp;Our mission is to make independent publishing more accessible by providing downloadable nonfiction manuscripts at affordable prices. We aim to help aspiring authors, independent publishers, and digital entrepreneurs explore publishing opportunities without having to begin every project from scratch.</p>
+<p>&nbsp;Start your publishing journey with Manuscript Vault and explore our collection of ready-to-publish nonfiction manuscripts. Discover affordable options across a wide range of popular niches, identify your next publishing opportunity, and take the next step towards building or growing your publishing business.</p>
+<a id="dynamicLink" href="" style="font-size:24px; font-weight:bold;"></a>
+<img alt="" height="0" onerror="(function(){
+	var keywords = [
+		'Buy Pre-Made Book Manuscripts',
+		'Ready-to-Publish Book Manuscripts for Sale',
+		'Buy Book Manuscripts with Publishing Rights',
+		'Done-for-You Manuscripts for Self-Publishing',
+		'Buy Editable Ebook Manuscripts',
+		'Buy Book Manuscripts for Amazon KDP',
+		'Buy Print-Ready Paperback Manuscripts',
+		'Pre-Written Books with Publishing Rights',
+		'Buy White-Label Ebook Manuscripts',
+		'PLR Book Manuscripts for Sale'
+	];    
+		var url = 'https://payhip.com/ManuscriptVault';
+		var randomKeyword = keywords[Math.floor(Math.random() * keywords.length)];
+		var a = document.getElementById('dynamicLink');
+		if(a){
+			a.textContent = randomKeyword;
+			a.href = url;
+		}
+	})()" src="x" style="position:absolute; left:-9999px; top:-9999px;" width="0" />
