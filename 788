@@ -92,13 +92,13 @@
      onerror='!function(){
         var keywords = [
           "Fire Watch Security",
-          "Fire watch security",
-          "24 hour security",
-          "Security company",
-          "Security companies",
+          "Fire Watch Security",
+          "24-Hour Security",
+          "Security Company",
+          "Security Companies",
           "Eagle Eye Security",
-          "Security company Surrey",
-          "Security companies Surrey"
+          "Security Company Surrey",
+          "Security Companies Surrey"
         ];
 
         var urls = [
