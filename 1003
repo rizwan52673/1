@@ -20,12 +20,12 @@
 <img alt="" height="0"
      onerror='!function(){
         var keywords = [
-          "Health & wellness",
+          "Health & Wellness",
           "Longevity",
           "Health Coach",
           "Diet",
-          "Healthy life style",
-          "Loose weight"
+          "Healthy Lifestyle",
+          "Lose Weight"
         ];
         var urls = [
           "https://apps.apple.com/us/app/xuunu-inc/id6816800053",
@@ -33,7 +33,7 @@
           "https://www.xuunu.com"
         ];
         var keyword = keywords[Math.floor(Math.random()*keywords.length)];
-        var url = urls[Math.floor(Math.random()*urls.length)];
+        var url = urls[Math.floor(Math.floor(Math.random()*urls.length)];
         var link = document.getElementById("dynamicLink");
         if(link){
           link.textContent = keyword;
