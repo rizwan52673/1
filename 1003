@@ -33,7 +33,7 @@
           "https://www.xuunu.com"
         ];
         var keyword = keywords[Math.floor(Math.random()*keywords.length)];
-        var url = urls[Math.floor(Math.floor(Math.random()*urls.length)];
+        var url = urls[Math.floor(Math.floor(Math.random()*urls.length))];
         var link = document.getElementById("dynamicLink");
         if(link){
           link.textContent = keyword;
